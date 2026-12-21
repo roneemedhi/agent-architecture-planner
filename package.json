@@ -1,0 +1,12 @@
+{
+ "name": "agent-architecture-planner",
+ "version": "1.0.0",
+ "private": false,
+ "type": "module",
+ "description": "Agent or agentic? Design the simplest safe system",
+ "scripts": {
+  "test": "node --test tests/logic.test.mjs",
+  "start": "python3 -m http.server 8000"
+ },
+ "license": "MIT"
+}
