@@ -34,3 +34,7 @@ https://productbyronee.me
 
 ## Licence
 MIT
+
+
+## Design, v1.2.0
+Unique blueprint archetype with a live interactive stage (Architecture blueprint), distinct navigation, hero, dashboard composition, chart style and motion. Free, on-device, no payments.
