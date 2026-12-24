@@ -2,8 +2,8 @@
 
 Agent or agentic? Design the simplest safe system.
 
-## Live Production App
-https://agentarch.productbyronee.me/
+🚀 **Live Interactive Demo:** [Launch App](https://agentarch.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Who it helps
 Builders and AI architects. Teams overbuild multi-agent systems for single-task jobs.
