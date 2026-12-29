@@ -9,6 +9,8 @@ Teams overbuild multi-agent systems for single-task jobs, then inherit the cost,
 
 ![Agent Architecture Planner blueprint showing sense, decide, act and verify swimlanes with the approval gate](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Who it is for
 
 Builders and AI architects scoping a new agent workflow, especially where a human approval point matters.
