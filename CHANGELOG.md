@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.1.0] - 2026-12-31
+- External pre-paint theme.js with saved choice, else system preference, WCAG AA text in both themes, 48px controls, overlap-free layout 320 to 2560px.
+- CSP _headers kept with external scripts only, script-src 'self' plus the auth host, no unsafe-inline.
+- Inputs are limited to their stated ranges in this planner, tools 1 to 20 and volume 1 to 10,000, anything outside is limited and explained below. Scores never NaN or Infinity. No interactive 3D, this planner is clearer flat.
+
+
 ## 2.0.0, 2026-12-22
 - Major unique redesign: bespoke first-viewport silhouette and page architecture for this app (dwg no. a-101 · scale 1:1 · approval gate shown), anti-slop art direction, purposeful motion. Core workflow, calculations, export, 710-term Atlas, engineering hardening and footer preserved.
 
